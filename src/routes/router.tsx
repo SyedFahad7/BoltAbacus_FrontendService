@@ -198,6 +198,7 @@ const TeacherOralTestPage = withLazyLoad(
 const TeacherLeaderboardPage = withLazyLoad(
   () => import('@pages/teacher/leaderboard')
 );
+const SignPage = withLazyLoad(() => import('@pages/sign'));
 
 export const router = createBrowserRouter([
   {
@@ -604,6 +605,17 @@ export const router = createBrowserRouter([
           {
             path: 'leaderboard',
             element: <TeacherLeaderboardPage />,
+          },
+        ],
+      },
+      // Route: 'boltabacus.com/sign' -> No Navbar, No Footer
+      {
+        path: 'sign',
+        element: <RootLayout withNavBar={false} withFooter={false} />,
+        children: [
+          {
+            path: '',
+            element: <SignPage />,
           },
         ],
       },

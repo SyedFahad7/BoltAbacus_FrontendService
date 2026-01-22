@@ -9,6 +9,7 @@ export const STUDENT_PROFILE_PAGE = '/student/profile';
 export const RESET_PASSWORD_PAGE = '/reset-password';
 export const FORGOT_PASSWORD_PAGE = '/forgot-password';
 export const LOGIN_PAGE = '/login';
+export const SIGN_PAGE = '/sign';
 
 export const STUDENT_ROUTE = '/student';
 export const STUDENT_DASHBOARD = `${STUDENT_ROUTE}/dashboard`;

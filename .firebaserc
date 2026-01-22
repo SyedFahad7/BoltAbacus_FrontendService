@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "winter-sensor-476713-c2",
+    "prod": "boltabacus-prod"
+  },
+  "targets": {},
+  "etags": {}
+}
