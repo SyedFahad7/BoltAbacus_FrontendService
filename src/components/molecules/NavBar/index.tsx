@@ -71,9 +71,9 @@ const NavBar: FC<NavBarProps> = () => {
                 </NavBarLink>
               </>
             ) : (
-              <NavBarLink type="desktop" href="/sign">
+              <NavBarLink type="desktop" href="/login">
                 <div className="w-[120px] desktop:w-[187px]">
-                  <Button type="active" text="Sign In" />
+                  <Button type="active" text="Log In" />
                 </div>
               </NavBarLink>
             )}
@@ -140,11 +140,11 @@ const NavBar: FC<NavBarProps> = () => {
               ) : (
                 <NavBarLink
                   type="mobile"
-                  href="/sign"
+                  href="/login"
                   onclick={handleMenuClick}
                 >
                   <div className="w-[120px] desktop:w-[187px]">
-                    <Button type="active" text="Sign In" />
+                    <Button type="active" text="Log In" />
                   </div>
                 </NavBarLink>
               )}

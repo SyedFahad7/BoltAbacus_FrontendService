@@ -117,7 +117,7 @@ const LoginForm: FC<LoginFormProps> = () => {
               Forgot Password?
             </p>
           </Link>
-          <FormButton text="Sign In" isLoading={isLoading} />
+          <FormButton text="Log In" isLoading={isLoading} />
           {formError !== '' && (
             <div className="flex justify-center text-xs text-center">
               <ErrorMessage errMessage={formError} iconRequired />
